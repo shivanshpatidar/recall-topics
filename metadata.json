@@ -1,0 +1,6 @@
+{
+  "name": "Exam Recall Arena",
+  "description": "Closed-book active recall, keyword retrieval, 7-part answer reconstruction, spaced retention, and timed exam simulation for Computer Science and Software Engineering students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

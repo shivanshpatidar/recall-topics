@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink-canvas: #11100E;
+  --color-ink-surface: #1A1815;
+  --color-ink-raised: #221F1B;
+  --color-ink-border: #2E2A24;
+  --color-ink-border-strong: #3F3931;
+  --color-ivory-text: #F3EFE6;
+  --color-parchment-muted: #A69E92;
+  --color-academic-gold: #D99B26;
+  --color-academic-gold-hover: #E5AC3B;
+  --color-sage-pass: #38A169;
+  --color-coral-miss: #E05A47;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #11100E;
+    color: #F3EFE6;
+    letter-spacing: 0.005em;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle custom scrollbar for Midnight Academic focus */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #11100E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E2A24;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3931;
+}
